@@ -13,6 +13,17 @@ body {
 	padding-right: 24px;
 }
 
+.box {
+		background-color: #BEDDFF;
+		border: 10px #001833;
+		border-radius: 10px;
+		padding-top:8px;
+		padding-bottom: 24px;
+		padding-left: 24px;
+		padding-right: 24px;
+		
+		
+	}
 
 
 html{background-color:#08163B;
@@ -24,6 +35,7 @@ radial-gradient(rgba(255,255,255,.4), rgba(255,255,255,.1) 2px, transparent 10px
 background-size: 550px 550px, 350px 350px, 250px 250px, 150px 150px; 
 background-position: 0 0, 40px 60px, 130px 270px, 70px 100px;
 	box-sizing: border-box;
+	font-family: sans-serif;
 }
 
 aside{
@@ -65,7 +77,8 @@ article{
 		padding-bottom: 24px;
 		padding-left: 24px;
 		padding-right: 24px;
-		margin-bottom: 8px;
+		margin-bottom: 4px;
+		margin-top: 4px;
 		
 		
 	}
